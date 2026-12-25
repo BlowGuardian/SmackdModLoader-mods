@@ -1,5 +1,5 @@
 R1 + Square: open / close menu
-L1 / R1: switch tabs (COMBAT, VISUALS, WORLD, PLAYER, CHESTS, CANNON, MISC)
+L1 / R1: switch tabs (COMBAT, WEAPON, VISUALS, WORLD, PLAYER, CHESTS, CANNON, MISC)
 D-Pad Up / Down: scroll items (hold to repeat)
 D-Pad Left / Right: adjust values / cycle options
 Cross (X): toggle or run selected item
