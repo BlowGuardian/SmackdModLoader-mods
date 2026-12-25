@@ -1,0 +1,11 @@
+R1 + Square: open / close menu
+L1 / R1: switch tabs (CHESTS, ESP, AIM, CANNON, PLAYER)
+D-Pad Up / Down: scroll items (hold to repeat)
+D-Pad Left / Right: adjust values / cycle options
+Cross (X): toggle or run selected item
+Circle (O): close menu
+
+Hotkeys:
+L1 + R1: toggle Chest Aura
+L1 + D-Pad Up: teleport to nearest chest
+L1 + R3: start / stop Chest Tour
