@@ -1,5 +1,5 @@
 R1 + Square: open / close menu
-L1 / R1: switch tabs (COMBAT, WEAPON, VISUALS, WORLD, PLAYER, CHESTS, CANNON, MISC)
+L1 / R1: switch tabs (COMBAT, WEAPON, VISUALS, WORLD, PLAYER, CHESTS, MISC, CONFIG)
 D-Pad Up / Down: scroll items (hold to repeat)
 D-Pad Left / Right: adjust values / cycle options
 Cross (X): toggle or run selected item
@@ -9,5 +9,5 @@ Hotkeys:
 L1 + R1: toggle Chest Aura
 L1 + D-Pad Up: teleport to nearest chest
 L1 + R3: start / stop Chest Tour
-L2: Aimbot lock (when Aimbot enabled)
+Aimbot Key (L2 default): Aimbot lock (configurable in COMBAT tab)
 R2: Silent Aim trigger (ON FIRE mode)
