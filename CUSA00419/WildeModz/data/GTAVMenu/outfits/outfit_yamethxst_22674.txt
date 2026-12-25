@@ -1,0 +1,16 @@
+name = ∑Patuz ~w~
+top = 228/11
+undershirt = 61/1
+legs = 59/9
+feet = 26/7
+accessories = 41/0
+bags = 40/0
+mask = 101/3
+gloves = 2/0
+decals = 11/2
+armor = -1/-1
+hats = 63/9
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1

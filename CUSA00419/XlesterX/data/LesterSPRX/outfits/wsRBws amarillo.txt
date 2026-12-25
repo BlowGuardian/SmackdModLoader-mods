@@ -1,0 +1,16 @@
+name = ~~ws~¦~R~IG~B~MAGIC¦~ws~
+top = 246/4
+undershirt = 62/2
+legs = 59/9
+feet = 137/0
+accessories = 124/1
+bags = 85/22
+mask = 123/4
+gloves = 10/0
+decals = 45/0
+armor = 21/1
+hats = 1/0
+glasses = 26/7
+ears = -1/-1
+watches = 40/3
+bracelets = 8/3

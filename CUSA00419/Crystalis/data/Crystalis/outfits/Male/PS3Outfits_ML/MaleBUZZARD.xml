@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Outfit name="MaleBUZZARD">
+  <Model>mp_m_freemode_01</Model>
+  <Components>
+    <C id="0" drawable="0" texture="0" palette="0"/>
+    <C id="1" drawable="54" texture="7" palette="0"/>
+    <C id="2" drawable="13" texture="4" palette="0"/>
+    <C id="3" drawable="81" texture="0" palette="0"/>
+    <C id="4" drawable="28" texture="1" palette="0"/>
+    <C id="5" drawable="10" texture="7" palette="0"/>
+    <C id="6" drawable="8" texture="2" palette="0"/>
+    <C id="7" drawable="41" texture="0" palette="0"/>
+    <C id="8" drawable="58" texture="0" palette="0"/>
+    <C id="9" drawable="0" texture="0" palette="0"/>
+    <C id="10" drawable="8" texture="0" palette="0"/>
+    <C id="11" drawable="0" texture="0" palette="0"/>
+  </Components>
+  <Props>
+    <P id="0" index="39" texture="0"/>
+    <P id="1" index="-1" texture="0"/>
+    <P id="2" index="-1" texture="0"/>
+  </Props>
+</Outfit>

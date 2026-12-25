@@ -1,0 +1,16 @@
+name = yAmethxst on X
+top = 454/0
+undershirt = 130/0
+legs = 155/0
+feet = 129/0
+accessories = 22/0
+bags = 85/6
+mask = 226/0
+gloves = 172/0
+decals = 104/0
+armor = -1/-1
+hats = 1/0
+glasses = 7/0
+ears = -1/-1
+watches = 45/0
+bracelets = 10/0

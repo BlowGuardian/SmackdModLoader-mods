@@ -1,0 +1,2227 @@
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef380000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef380000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e998000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: FAILED, 0 bytes
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eee40000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eee80000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ee240000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100efaf800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: FAILED, 0 bytes
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100efaf800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: FAILED, 0 bytes
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ee240000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e418000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: FAILED, 0 bytes
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e418000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: FAILED, 0 bytes
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ee240000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12e7600000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e3f0000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: FAILED, 0 bytes
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e3f0000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: FAILED, 0 bytes
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100f0a9800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: FAILED, 0 bytes
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ede40000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100f0a9800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: FAILED, 0 bytes
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100f0a9800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: FAILED, 0 bytes
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ede40000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ede40000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881470000
+[Banner image] descriptor -> 0x881470000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ede40000 dataSize 0x40000
+[Banner image] descriptor -> 0x881470000 256x64 pitch 256
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ee800000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ee800000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ee800000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eedc0000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100fdc1800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: FAILED, 0 bytes
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100ee98000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 262272 bytes
+[Background image] dds 512x512 fourcc DXT3
+[Background image] refused: /data/paradise/background.dds: tiene que ser DXT5
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100ee98000 dataSize 0x8000
+[Background image] refused: /data/paradise/background.dds: tiene que ser DXT5
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef300000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100f668000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 262272 bytes
+[Background image] dds 512x512 fourcc DXT3
+[Background image] modo descriptor no disponible, pruebo escribir la textura
+[Background image] refused: /data/paradise/background.dds: DXT3 necesita el modo descriptor (no hay memoria)
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100f668000 dataSize 0x8000
+[Background image] modo descriptor no disponible, pruebo escribir la textura
+[Background image] refused: /data/paradise/background.dds: DXT3 necesita el modo descriptor (no hay memoria)
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef9c0000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef9c0000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef9c0000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e788000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+[Background image] refused: /data/paradise/background.dds: tiene que ser DXT5 o DXT3
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e788000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+[Background image] refused: /data/paradise/background.dds: tiene que ser DXT5 o DXT3
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100f7e0000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 262272 bytes
+[Background image] dds 512x512 fourcc DXT3
+allocate direct 0x40000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef480000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Banner image] descriptor -> 0x8814a0000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Background image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef480000 dataSize 0x40000
+[Banner image] descriptor -> 0x8814a0000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100f7e0000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100f7e0000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100f7e0000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e960000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e960000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eee00000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1010410000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1010c05800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Scrollbar image] descriptor -> 0x881480000 256x16 pitch 256
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x101048a000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x101043a000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x1010428000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x1010482000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle On image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12e6bc0000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Banner image] descriptor -> 0x8814d0000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1010410000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1010410000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Toggle On image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x1010482000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle On image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x101048a000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x101043a000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] descriptor restaurado
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x1010428000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1010410000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12e6bc0000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+[Banner image] descriptor -> 0x8814d0000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1010c05800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+[Scrollbar image] descriptor -> 0x881480000 256x16 pitch 256
+[Background image] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x1010428000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x1010428000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x101043a000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x101048a000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x1010482000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+[Toggle On image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Scrollbar image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1010c05800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881480000 256x16 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1010410000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100f6b0000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12e6100000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100fe4d800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Scrollbar image] descriptor -> 0x881490000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100f71e000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100f726000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100f716000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100f704000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle Off (selected)] descriptor -> 0x8814d0000 32x32 pitch 32
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12e6100000 dataSize 0x40000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12e6100000 dataSize 0x40000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12e6100000 dataSize 0x40000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Scrollbar image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100fe4d800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881490000 256x16 pitch 256
+[Scrollbar image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100fe4d800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881490000 256x16 pitch 256
+[Toggle On image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100f71e000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100f726000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100f71e000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Background image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Scrollbar image] descriptor restaurado
+[Toggle On image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100f716000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off image] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100f704000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100fe4d800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881490000 256x16 pitch 256
+[Scrollbar image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100f6b0000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12e6100000 dataSize 0x40000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12e6100000 dataSize 0x40000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eec40000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100ee5f800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Scrollbar image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100e8b2000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On image] descriptor restaurado
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e8ba000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On (selected)] descriptor restaurado
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e8ba000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e8aa000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e8aa000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100e8b2000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100ee5f800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Scrollbar image] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100e898000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e738000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Background image] descriptor -> 0x8814c0000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100ee5f800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Scrollbar image] descriptor restaurado
+[Toggle On image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100e898000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e8aa000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e738000 dataSize 0x8000
+[Background image] descriptor -> 0x8814c0000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eec40000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100ee5f800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100e8b2000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e8ba000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e8aa000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100e898000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e738000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+[Background image] descriptor -> 0x8814c0000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eec40000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100ee5f800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100e8b2000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e8ba000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e8aa000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100e898000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e8ba000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On (selected)] descriptor restaurado
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e8ba000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eec40000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Toggle On (selected)] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e8aa000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100e898000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100e8b2000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eec40000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e8ba000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e8aa000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100e8b2000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100e898000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100e898000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ee900000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100e8cf800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e3b0000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Background image] descriptor -> 0x881480000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ee900000 dataSize 0x40000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100e41e000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e426000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e416000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off image] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100e404000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle Off (selected)] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e416000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle On image] descriptor restaurado
+[Scrollbar image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Background image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ee640000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Banner image] descriptor -> 0x881460000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100e298000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881470000
+[Background image] descriptor -> 0x881470000 512x512 pitch 512
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x10101b5800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Scrollbar image] descriptor -> 0x881490000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100e41e000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e426000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle On (selected)] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100e416000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100e404000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle Off (selected)] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100e426000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Background image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Scrollbar image] descriptor restaurado
+[Toggle On image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle Off (selected)] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100ee50000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef140000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100fa71800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Scrollbar image] descriptor -> 0x881490000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100ee7a000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100eec2000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100ee72000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off image] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100ee72000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100ee60000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle Off (selected)] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100ee72000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off image] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100ee72000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle On image] descriptor restaurado
+[Scrollbar image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Background image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100eb88000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12eeec0000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100ee6d800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Scrollbar image] descriptor -> 0x881490000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100ed0a000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100ed12000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle On (selected)] descriptor restaurado
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100ed02000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100ecb0000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle Off (selected)] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100ed12000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x100efe8000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12ef2c0000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x100f5d5800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Scrollbar image] descriptor -> 0x881490000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x100f13a000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x100f182000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x100f132000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x100f120000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle Off (selected)] descriptor -> 0x8814d0000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1099ba0000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x130b580000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108b1c5800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Scrollbar image] descriptor -> 0x881490000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108b19a000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108b1a2000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle On (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108b192000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off image] descriptor -> 0x8814c0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108b180000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle Off (selected)] descriptor -> 0x8814d0000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1099ba0000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x130b580000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108b19a000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Toggle On image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108b1a2000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108b192000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off image] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108b180000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off (selected)] descriptor -> 0x8814c0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108b1c5800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Scrollbar image] descriptor -> 0x8814d0000 256x16 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1099ba0000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x130b580000 dataSize 0x40000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108b1c5800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x8814d0000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108b19a000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108b1a2000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108b192000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108b180000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814c0000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1099ba0000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x130b580000 dataSize 0x40000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108b1c5800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x8814d0000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108b19a000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108b1a2000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108b192000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108b180000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814c0000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1099ba0000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x130b580000 dataSize 0x40000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108b1c5800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x8814d0000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108b19a000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108b1a2000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108b192000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108b180000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814c0000 32x32 pitch 32
+[Background image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1099ba0000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1099ba0000 dataSize 0x8000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x130b580000 dataSize 0x40000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x1099ba0000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x130b580000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108b19e000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Toggle On image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108b1a6000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108b196000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off image] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108b184000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off (selected)] descriptor -> 0x8814c0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108b1c5800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Scrollbar image] descriptor -> 0x8814d0000 256x16 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108af30000 dataSize 0x8000
+[Background image] file /data/paradise/background.dds: ok, 131200 bytes
+[Background image] dds 512x512 fourcc DXT1
+allocate direct 0x20000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881460000
+[Background image] descriptor -> 0x881460000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x130b380000 dataSize 0x40000
+[Banner image] file /data/paradise/banner.dds: ok, 16512 bytes
+[Banner image] dds 256x64 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881480000
+[Banner image] descriptor -> 0x881480000 256x64 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108af9a000 dataSize 0x1000
+[Toggle On image] file /data/paradise/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881490000
+[Toggle On image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108afa2000 dataSize 0x1000
+[Toggle On (selected)] file /data/paradise/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108af92000 dataSize 0x1000
+[Toggle Off image] file /data/paradise/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off image] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108af80000 dataSize 0x1000
+[Toggle Off (selected)] file /data/paradise/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] dds 32x32 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814c0000
+[Toggle Off (selected)] descriptor -> 0x8814c0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108afc1800 dataSize 0x400
+[Scrollbar image] file /data/paradise/scroller.dds: ok, 4224 bytes
+[Scrollbar image] dds 256x16 fourcc DXT5
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814d0000
+[Scrollbar image] descriptor -> 0x8814d0000 256x16 pitch 256
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x1045258000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle Off (selected)] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x104526a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle Off image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x104527a000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x1045272000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x10451db800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Scrollbar image] descriptor -> 0x8814b0000 256x16 pitch 256
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12c9a00000 dataSize 0x40000
+[Banner image] file /data/LesterSPRX/Images/banner.dds: ok, 16512 bytes
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814c0000
+[Banner image] descriptor -> 0x8814c0000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x10451f8000 dataSize 0x8000
+[Background image] file /data/LesterSPRX/Images/background.dds: ok, 131200 bytes
+allocate direct 0x20000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814d0000
+[Background image] descriptor -> 0x8814d0000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x10451f8000 dataSize 0x8000
+[Background image] descriptor -> 0x8814d0000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12c9a00000 dataSize 0x40000
+[Banner image] descriptor -> 0x8814c0000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Background image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12c9a00000 dataSize 0x40000
+[Banner image] descriptor -> 0x8814c0000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Scrollbar image] descriptor restaurado
+[Toggle On image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x1045258000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x104526a000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x104527a000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x1045272000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1ee000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1f6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1e6000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1d4000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e1c0000 dataSize 0x8000
+[Background image] file /data/LesterSPRX/Images/background.dds: ok, 131200 bytes
+allocate direct 0x20000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Background image] descriptor -> 0x8814b0000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12de100000 dataSize 0x40000
+[Banner image] file /data/LesterSPRX/Images/banner.dds: ok, 16512 bytes
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814d0000
+[Banner image] descriptor -> 0x8814d0000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x103a24d800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814e0000
+[Scrollbar image] descriptor -> 0x8814e0000 256x16 pitch 256
+[Background image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Scrollbar image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1ee000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1f6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1e6000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1d4000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e27e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2c6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e264000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle On image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e27e000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e27e000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2c6000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e264000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e26e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e266000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e254000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e254000 dataSize 0x1000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle On image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e26e000 dataSize 0x1000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e266000 dataSize 0x1000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1f2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1fa000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1ea000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1d8000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e17e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1c6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e176000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e164000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e242000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e24a000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1fa000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1e8000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e2c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e27a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e268000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e242000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e24a000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1fa000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1e8000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e1d0000 dataSize 0x8000
+[Background image] file /data/LesterSPRX/Images/background.dds: ok, 131200 bytes
+allocate direct 0x20000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x881510000
+[Background image] descriptor -> 0x881510000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e1d0000 dataSize 0x8000
+[Background image] descriptor -> 0x881510000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e1d0000 dataSize 0x8000
+[Background image] descriptor -> 0x881510000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12de180000 dataSize 0x40000
+[Banner image] file /data/LesterSPRX/Images/banner.dds: ok, 16512 bytes
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x881350000
+[Banner image] descriptor -> 0x881350000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Background image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e17e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1c6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e176000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e164000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e35a000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e362000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e352000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e340000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e4c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e4ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e47a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e468000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e27e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2c6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e264000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1ee000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1f6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1e6000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1d4000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e27e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2c6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e264000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108eb5e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108eb66000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108eb56000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108eb44000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x103c307800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Scrollbar image] descriptor -> 0x8814b0000 256x16 pitch 256
+[Scrollbar image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x103c307800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x8814b0000 256x16 pitch 256
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12de100000 dataSize 0x40000
+[Banner image] file /data/LesterSPRX/Images/banner.dds: ok, 16512 bytes
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814c0000
+[Banner image] descriptor -> 0x8814c0000 256x64 pitch 256
+[Banner image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12de100000 dataSize 0x40000
+[Banner image] descriptor -> 0x8814c0000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e150000 dataSize 0x8000
+[Background image] file /data/LesterSPRX/Images/background.dds: ok, 131200 bytes
+allocate direct 0x20000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814d0000
+[Background image] descriptor -> 0x8814d0000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Scrollbar image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1f2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1fa000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1ea000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1d8000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e1c0000 dataSize 0x8000
+[Background image] file /data/LesterSPRX/Images/background.dds: ok, 131200 bytes
+allocate direct 0x20000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Background image] descriptor -> 0x8814b0000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12de100000 dataSize 0x40000
+[Banner image] file /data/LesterSPRX/Images/banner.dds: ok, 16512 bytes
+allocate direct 0x10000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814d0000
+[Banner image] descriptor -> 0x8814d0000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1047f13800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0xa0000
+map direct -> 0x0 addr 0x8814e0000
+[Scrollbar image] descriptor -> 0x8814e0000 256x16 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e1c0000 dataSize 0x8000
+[Background image] file /data/LesterSPRX/Images/background.dds: ok, 131200 bytes
+[Background image] descriptor -> 0x8814b0000 512x512 pitch 512
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12de100000 dataSize 0x40000
+[Banner image] file /data/LesterSPRX/Images/banner.dds: ok, 16512 bytes
+[Banner image] descriptor -> 0x8814d0000 256x64 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1047f13800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+[Scrollbar image] descriptor -> 0x8814e0000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1f2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1fa000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1ea000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1d8000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Banner image] descriptor restaurado
+[Background image] descriptor restaurado
+[Scrollbar image] descriptor restaurado
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1b2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ba000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1aa000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e198000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x104d38f800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Scrollbar image] descriptor -> 0x8814b0000 256x16 pitch 256
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12de100000 dataSize 0x40000
+[Banner image] file /data/LesterSPRX/Images/banner.dds: ok, 16512 bytes
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x8814c0000
+[Banner image] descriptor -> 0x8814c0000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e180000 dataSize 0x8000
+[Background image] file /data/LesterSPRX/Images/background.dds: ok, 131200 bytes
+allocate direct 0x20000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x8814d0000
+[Background image] descriptor -> 0x8814d0000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ba000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Scrollbar image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ba000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] descriptor restaurado
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ba000 dataSize 0x1000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e08a000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e092000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e082000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e030000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e242000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e24a000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1fa000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1e8000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e282000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e28a000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e23a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e228000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e26e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e266000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e254000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e2c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e27a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e268000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1051861800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x881510000
+[Scrollbar image] descriptor -> 0x881510000 256x16 pitch 256
+[Scrollbar image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1051861800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881510000 256x16 pitch 256
+[Scrollbar image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1051861800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881510000 256x16 pitch 256
+[Scrollbar image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1051861800 dataSize 0x400
+[Scrollbar image] descriptor -> 0x881510000 256x16 pitch 256
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12de200000 dataSize 0x40000
+[Banner image] file /data/LesterSPRX/Images/banner.dds: ok, 16512 bytes
+allocate direct 0x10000 -> 0x0 phys 0x80000
+map direct -> 0x0 addr 0x881520000
+[Banner image] descriptor -> 0x881520000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e250000 dataSize 0x8000
+[Background image] file /data/LesterSPRX/Images/background.dds: ok, 131200 bytes
+allocate direct 0x20000 -> 0x0 phys 0x90000
+map direct -> 0x0 addr 0x881530000
+[Background image] descriptor -> 0x881530000 512x512 pitch 512
+[Banner image] descriptor restaurado
+[Background image] descriptor restaurado
+[Banner image] commonmenu/gradient_bgd: format 77 mips 1 tile 13 size 512x512 data 0x12de200000 dataSize 0x40000
+[Banner image] descriptor -> 0x881520000 256x64 pitch 256
+[Background image] commonmenu/interaction_bgd: format 71 mips 1 tile 13 size 512x128 data 0x108e250000 dataSize 0x8000
+[Background image] descriptor -> 0x881530000 512x512 pitch 512
+[Background image] descriptor restaurado
+[Banner image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e1eb800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108d35b800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Scrollbar image] descriptor -> 0x8814d0000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108d332000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On image] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108d33a000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle On (selected)] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108d32a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off image] descriptor -> 0x881500000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108d318000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x881510000
+[Toggle Off (selected)] descriptor -> 0x881510000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108d2a2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108d2aa000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108d29a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108d288000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108d2cb800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x881510000
+[Scrollbar image] descriptor -> 0x881510000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e2db800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e27e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2c6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e264000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e27e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2c6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e264000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e2db800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Scrollbar image] descriptor -> 0x8814b0000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e319800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e2ee000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2f6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e2e6000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e2d4000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e319800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e2f2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2fa000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e2ea000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e2d8000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1ee000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1f6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e1e6000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e1d4000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e219800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x881510000
+[Scrollbar image] descriptor -> 0x881510000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e1db800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Scrollbar image] descriptor -> 0x8814d0000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e17e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On image] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1c6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle On (selected)] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e176000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off image] descriptor -> 0x881500000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e164000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x881510000
+[Toggle Off (selected)] descriptor -> 0x881510000 32x32 pitch 32
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e1c2000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x8814d0000
+[Toggle On image] descriptor -> 0x8814d0000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e1ca000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x8814e0000
+[Toggle On (selected)] descriptor -> 0x8814e0000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e17a000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x8814f0000
+[Toggle Off image] descriptor -> 0x8814f0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e168000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x881500000
+[Toggle Off (selected)] descriptor -> 0x881500000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e1eb800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x881510000
+[Scrollbar image] descriptor -> 0x881510000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108e27e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Toggle On image] descriptor -> 0x881470000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108e2c6000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On (selected)] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108e276000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle Off image] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108e264000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off (selected)] descriptor -> 0x8814a0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e2db800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Scrollbar image] descriptor -> 0x8814b0000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108d479800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108d44e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108d456000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108d446000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108d3f4000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108d44d800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Toggle On image] commonmenu/shop_box_tick: format 77 mips 1 tile 13 size 64x64 data 0x108d42e000 dataSize 0x1000
+[Toggle On image] file /data/LesterSPRX/Images/toggle_on.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x40000
+map direct -> 0x0 addr 0x881480000
+[Toggle On image] descriptor -> 0x881480000 32x32 pitch 32
+[Toggle On (selected)] commonmenu/shop_box_tickb: format 77 mips 1 tile 13 size 64x64 data 0x108d436000 dataSize 0x1000
+[Toggle On (selected)] file /data/LesterSPRX/Images/toggle_on_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x50000
+map direct -> 0x0 addr 0x881490000
+[Toggle On (selected)] descriptor -> 0x881490000 32x32 pitch 32
+[Toggle Off image] commonmenu/shop_box_blank: format 77 mips 1 tile 13 size 64x64 data 0x108d426000 dataSize 0x1000
+[Toggle Off image] file /data/LesterSPRX/Images/toggle_off.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x60000
+map direct -> 0x0 addr 0x8814a0000
+[Toggle Off image] descriptor -> 0x8814a0000 32x32 pitch 32
+[Toggle Off (selected)] commonmenu/shop_box_blankb: format 77 mips 1 tile 13 size 64x64 data 0x108d414000 dataSize 0x1000
+[Toggle Off (selected)] file /data/LesterSPRX/Images/toggle_off_highlighted.dds: ok, 1152 bytes
+allocate direct 0x10000 -> 0x0 phys 0x70000
+map direct -> 0x0 addr 0x8814b0000
+[Toggle Off (selected)] descriptor -> 0x8814b0000 32x32 pitch 32
+[Toggle Off (selected)] descriptor restaurado
+[Toggle Off image] descriptor restaurado
+[Toggle On (selected)] descriptor restaurado
+[Toggle On image] descriptor restaurado
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e467800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108e1e5800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108bb57800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881670000
+[Scrollbar image] descriptor -> 0x881670000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x108b691800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881670000
+[Scrollbar image] descriptor -> 0x881670000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1001641800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881470000
+[Scrollbar image] descriptor -> 0x881470000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1045ab3800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881620000
+[Scrollbar image] descriptor -> 0x881620000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x104216b800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: ok, 4224 bytes
+allocate direct 0x10000 -> 0x0 phys 0x30000
+map direct -> 0x0 addr 0x881420000
+[Scrollbar image] descriptor -> 0x881420000 256x16 pitch 256
+[Scrollbar image] mpinventory/mp_specitem_meth: format 77 mips 1 tile 13 size 32x32 data 0x1040567800 dataSize 0x400
+[Scrollbar image] file /data/LesterSPRX/Images/scroller.dds: FAILED, 0 bytes

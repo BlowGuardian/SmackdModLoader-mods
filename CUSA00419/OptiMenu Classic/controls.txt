@@ -1,0 +1,2 @@
+D-pad Up / Down: move.  D-pad Left / Right: change value.
+Cross: select or toggle.  Circle: back.

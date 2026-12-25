@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Outfit name="FemaleTryhardBlackRed01">
+  <Model>mp_f_freemode_01</Model>
+  <Components>
+    <C id="0" drawable="1" texture="1" palette="0"/>
+    <C id="1" drawable="56" texture="8" palette="0"/>
+    <C id="2" drawable="10" texture="6" palette="0"/>
+    <C id="3" drawable="18" texture="0" palette="0"/>
+    <C id="4" drawable="27" texture="4" palette="0"/>
+    <C id="5" drawable="10" texture="17" palette="0"/>
+    <C id="6" drawable="26" texture="0" palette="0"/>
+    <C id="7" drawable="23" texture="2" palette="0"/>
+    <C id="8" drawable="35" texture="0" palette="0"/>
+    <C id="9" drawable="0" texture="0" palette="0"/>
+    <C id="10" drawable="0" texture="0" palette="0"/>
+    <C id="11" drawable="54" texture="3" palette="0"/>
+  </Components>
+  <Props>
+    <P id="0" index="38" texture="0"/>
+    <P id="1" index="-1" texture="0"/>
+    <P id="2" index="-1" texture="0"/>
+  </Props>
+</Outfit>

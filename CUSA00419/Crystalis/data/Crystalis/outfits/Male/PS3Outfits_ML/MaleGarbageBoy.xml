@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Outfit name="MaleGarbageBoy">
+  <Model>mp_m_freemode_01</Model>
+  <Components>
+    <C id="0" drawable="0" texture="0" palette="0"/>
+    <C id="1" drawable="36" texture="0" palette="0"/>
+    <C id="2" drawable="13" texture="4" palette="0"/>
+    <C id="3" drawable="62" texture="0" palette="0"/>
+    <C id="4" drawable="33" texture="0" palette="0"/>
+    <C id="5" drawable="41" texture="0" palette="0"/>
+    <C id="6" drawable="6" texture="0" palette="0"/>
+    <C id="7" drawable="84" texture="4" palette="0"/>
+    <C id="8" drawable="59" texture="0" palette="0"/>
+    <C id="9" drawable="0" texture="0" palette="0"/>
+    <C id="10" drawable="7" texture="0" palette="0"/>
+    <C id="11" drawable="72" texture="4" palette="0"/>
+  </Components>
+  <Props>
+    <P id="0" index="45" texture="1"/>
+    <P id="1" index="5" texture="5"/>
+    <P id="2" index="-1" texture="0"/>
+  </Props>
+</Outfit>

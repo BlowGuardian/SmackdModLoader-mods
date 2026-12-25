@@ -1,0 +1,2 @@
+D-pad: move.  Cross: select.  Circle: back.
+Open buttons: Settings > Open Button 1 and Open Button 2.

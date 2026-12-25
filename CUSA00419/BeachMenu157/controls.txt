@@ -1,0 +1,2 @@
+D-pad: move.  Cross: select.  Circle: back.
+Open buttons come from the release notes (not in the plugin file).

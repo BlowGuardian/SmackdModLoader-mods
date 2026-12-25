@@ -1,0 +1,16 @@
+name = ~HC_132~<font size='70'>¦BLAS
+top = 178/5
+undershirt = 193/8
+legs = 97/23
+feet = 67/3
+accessories = 114/0
+bags = 85/12
+mask = 4/0
+gloves = 18/0
+decals = 239/7
+armor = 56/2
+hats = 59/4
+glasses = 30/1
+ears = -1/-1
+watches = 40/1
+bracelets = 8/1

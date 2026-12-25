@@ -1,0 +1,2 @@
+Open buttons are not in this plugin file. Use the author's notes.
+In menu: D-pad move.  Cross select.  Circle back.

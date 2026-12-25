@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Outfit name="FemaleTryhardCorBei">
+  <Model>mp_f_freemode_01</Model>
+  <Components>
+    <C id="0" drawable="1" texture="1" palette="0"/>
+    <C id="1" drawable="36" texture="0" palette="0"/>
+    <C id="2" drawable="10" texture="6" palette="0"/>
+    <C id="3" drawable="63" texture="0" palette="0"/>
+    <C id="4" drawable="30" texture="3" palette="0"/>
+    <C id="5" drawable="31" texture="0" palette="0"/>
+    <C id="6" drawable="27" texture="0" palette="0"/>
+    <C id="7" drawable="63" texture="0" palette="0"/>
+    <C id="8" drawable="39" texture="7" palette="0"/>
+    <C id="9" drawable="0" texture="0" palette="0"/>
+    <C id="10" drawable="0" texture="0" palette="0"/>
+    <C id="11" drawable="64" texture="5" palette="0"/>
+  </Components>
+  <Props>
+    <P id="0" index="38" texture="3"/>
+    <P id="1" index="-1" texture="0"/>
+    <P id="2" index="-1" texture="0"/>
+  </Props>
+</Outfit>

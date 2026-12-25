@@ -1,0 +1,4 @@
+Open with Square + D-pad Right (default). Settings has Restore Default Open Controls.
+D-pad: move.  Cross: select.  Circle: back.
+Outfits, Lua scripts, maps and CSC scripts are in /data/Expulsion after you turn Expulsion ON.
+V8.0 works on US/EUR GTA V 1.57 (also US 1.56 and 1.00). Keep only one menu ON.

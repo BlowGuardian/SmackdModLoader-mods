@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Outfit name="MaleFullBlack1">
+  <Model>mp_m_freemode_01</Model>
+  <Components>
+    <C id="0" drawable="0" texture="0" palette="0"/>
+    <C id="1" drawable="36" texture="0" palette="0"/>
+    <C id="2" drawable="13" texture="4" palette="0"/>
+    <C id="3" drawable="77" texture="0" palette="0"/>
+    <C id="4" drawable="33" texture="0" palette="0"/>
+    <C id="5" drawable="31" texture="0" palette="0"/>
+    <C id="6" drawable="1" texture="1" palette="0"/>
+    <C id="7" drawable="30" texture="2" palette="0"/>
+    <C id="8" drawable="58" texture="0" palette="0"/>
+    <C id="9" drawable="0" texture="0" palette="0"/>
+    <C id="10" drawable="0" texture="0" palette="0"/>
+    <C id="11" drawable="53" texture="0" palette="0"/>
+  </Components>
+  <Props>
+    <P id="0" index="45" texture="1"/>
+    <P id="1" index="-1" texture="0"/>
+    <P id="2" index="-1" texture="0"/>
+  </Props>
+</Outfit>

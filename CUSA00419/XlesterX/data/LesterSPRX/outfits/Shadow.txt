@@ -1,0 +1,16 @@
+name = ~y~Ω¦~p~Shadow~y~¦Ω
+top = 178/0
+undershirt = 137/1
+legs = 87/22
+feet = 64/9
+accessories = 125/0
+bags = 81/2
+mask = 166/1
+gloves = 111/13
+decals = 11/1
+armor = 21/2
+hats = 59/2
+glasses = 30/3
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0

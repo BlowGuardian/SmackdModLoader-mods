@@ -1,0 +1,16 @@
+name = 1
+top = 49/1
+undershirt = 0/-1
+legs = 31/1
+feet = 12/7
+accessories = 30/1
+bags = 44/0
+mask = 16/0
+gloves = 17/1
+decals = 8/2
+armor = 11/0
+hats = 39/1
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1

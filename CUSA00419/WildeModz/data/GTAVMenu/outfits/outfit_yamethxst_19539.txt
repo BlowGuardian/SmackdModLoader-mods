@@ -1,0 +1,16 @@
+name = ~m~~ws~~h~TEMP~ws~
+top = 313/8
+undershirt = 22/0
+legs = 26/0
+feet = 4/4
+accessories = 125/0
+bags = 85/9
+mask = 54/0
+gloves = 17/0
+decals = 0/0
+armor = 24/4
+hats = 1/0
+glasses = 23/9
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0

@@ -1,0 +1,3 @@
+Start-up notice shows the current Open Bind (Open Menu With ...).
+Change it: Settings > Open Bind > press Cross, hold two buttons.
+In menu: L1 / R1 submenus.  D-pad move.  Cross select.  Circle back.

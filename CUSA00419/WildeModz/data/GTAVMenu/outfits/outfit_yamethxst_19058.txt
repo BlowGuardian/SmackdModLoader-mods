@@ -1,0 +1,16 @@
+name = ~ws~~m~¦NoRzy CM 3¦~ws~
+top = 143/5
+undershirt = 153/0
+legs = 59/5
+feet = 8/5
+accessories = 125/0
+bags = 40/0
+mask = 166/2
+gloves = 110/7
+decals = 8/3
+armor = 22/5
+hats = 1/0
+glasses = 27/0
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1

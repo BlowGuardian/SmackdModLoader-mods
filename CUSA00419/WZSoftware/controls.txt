@@ -1,0 +1,2 @@
+D-pad: move.  Cross: choose.  Circle: cancel.
+Colour picker: D-pad S/V, L1/R1 hue, L2/R2 alpha, Circle closes.

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Outfit name="FemaleSpecialXMas">
+  <Model>mp_f_freemode_01</Model>
+  <Components>
+    <C id="0" drawable="1" texture="1" palette="0"/>
+    <C id="1" drawable="36" texture="0" palette="0"/>
+    <C id="2" drawable="10" texture="6" palette="0"/>
+    <C id="3" drawable="53" texture="0" palette="0"/>
+    <C id="4" drawable="32" texture="0" palette="0"/>
+    <C id="5" drawable="44" texture="0" palette="0"/>
+    <C id="6" drawable="3" texture="3" palette="0"/>
+    <C id="7" drawable="17" texture="3" palette="0"/>
+    <C id="8" drawable="3" texture="0" palette="0"/>
+    <C id="9" drawable="8" texture="1" palette="0"/>
+    <C id="10" drawable="0" texture="0" palette="0"/>
+    <C id="11" drawable="45" texture="3" palette="0"/>
+  </Components>
+  <Props>
+    <P id="0" index="44" texture="0"/>
+    <P id="1" index="-1" texture="0"/>
+    <P id="2" index="-1" texture="0"/>
+  </Props>
+</Outfit>

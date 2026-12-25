@@ -1,0 +1,3 @@
+Start-up notice shows the current bind: Discarded v3 Remake | Open Menu: ...
+Change it in the menu: Settings > Opening Bind.
+In menu: D-pad move.  Cross select.  Circle cancel.

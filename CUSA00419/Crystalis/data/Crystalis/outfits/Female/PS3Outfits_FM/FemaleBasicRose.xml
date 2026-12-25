@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Outfit name="FemaleBasicRose">
+  <Model>mp_f_freemode_01</Model>
+  <Components>
+    <C id="0" drawable="0" texture="0" palette="0"/>
+    <C id="1" drawable="54" texture="9" palette="0"/>
+    <C id="2" drawable="10" texture="6" palette="0"/>
+    <C id="3" drawable="97" texture="0" palette="0"/>
+    <C id="4" drawable="14" texture="8" palette="0"/>
+    <C id="5" drawable="24" texture="17" palette="0"/>
+    <C id="6" drawable="1" texture="6" palette="0"/>
+    <C id="7" drawable="23" texture="1" palette="0"/>
+    <C id="8" drawable="34" texture="0" palette="0"/>
+    <C id="9" drawable="0" texture="0" palette="0"/>
+    <C id="10" drawable="0" texture="0" palette="0"/>
+    <C id="11" drawable="14" texture="2" palette="0"/>
+  </Components>
+  <Props>
+    <P id="0" index="38" texture="3"/>
+    <P id="1" index="-1" texture="0"/>
+    <P id="2" index="-1" texture="0"/>
+  </Props>
+</Outfit>

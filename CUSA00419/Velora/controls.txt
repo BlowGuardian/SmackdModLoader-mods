@@ -1,0 +1,4 @@
+Change buttons: Settings > Menu Button 1 / Menu Button 2.
+D-pad: move.  Cross: select.  Circle: back.
+Extra: Square + R1 flight.  R3 + L3 No Clip.
+VOID.lua is in /data/Velora/lua: open it from the Velora Lua list.
