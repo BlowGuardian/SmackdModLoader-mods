@@ -1,6 +1,0 @@
-#GetSmackd 2.1 Controls
-Open / Close Menu : R1 + Square or L1 + Options or Touchpad + Options
-Navigate Cards    : D-Pad Up / Down / Left / Right
-Toggle / Adj      : X (Cross) / D-Pad Left-Right
-Switch Tabs       : L1 / R1
-Close Menu        : O (Circle)
