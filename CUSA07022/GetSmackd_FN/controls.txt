@@ -1,13 +1,9 @@
-R1 + Square: open / close menu
-L1 / R1: switch tabs (COMBAT, WEAPON, VISUALS, WORLD, PLAYER, CHESTS, MISC, CONFIG)
-D-Pad Up / Down: scroll items (hold to repeat)
-D-Pad Left / Right: adjust values / cycle options
-Cross (X): toggle or run selected item
-Circle (O): close menu
-
-Hotkeys:
-L1 + R1: toggle Chest Aura
-L1 + D-Pad Up: teleport to nearest chest
-L1 + R3: start / stop Chest Tour
-Aimbot Key (L2 default): Aimbot lock (configurable in COMBAT tab)
-R2: Silent Aim trigger (ON FIRE mode)
+#GetSmackd FN v161 Controls
+Open / Close Menu : Share + Options (or Touchpad / R1+Square / L1+Options in Settings)
+Navigate Cards    : D-Pad Up / Down / Left / Right
+Toggle / Action   : X (Cross)
+Switch Tabs       : L1 / R1
+Close Menu        : O (Circle)
+Chest Aura        : L1 + R1
+Chest Tour        : L1 + R3
+TP Nearest Chest  : L1 + D-Pad Up
