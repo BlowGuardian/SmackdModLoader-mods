@@ -1,6 +1,6 @@
 ﻿Open / Close Menu: Touchpad
 Navigate: D-Pad Up / Down
-Switch Tabs: L1 / R1 (Combat, Visuals, Players, Misc, Settings)
+Switch Tabs: L1 / R1 (Combat, Visuals, Players, World, Settings)
 Toggle / Activate / Open Picker: Cross (X) or Square
 Adjust Sliders / Config Profile: D-Pad Left / Right
 Color Picker (when open): D-Pad Up/Down = R/G/B, Left/Right = +/-5, L1/R1 = +/-25, X/Square/Circle = Close
