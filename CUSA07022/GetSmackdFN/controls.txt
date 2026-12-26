@@ -1,0 +1,5 @@
+﻿Open / Close Menu: Touchpad
+Navigate: D-Pad / Left Stick
+Select: Cross (X)
+Back: Circle (O)
+Config path: /data/GoldHEN/GetSmackdFN/fn_globals.bin
