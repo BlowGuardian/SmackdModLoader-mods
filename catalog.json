@@ -50,8 +50,8 @@
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Crystalis/controls.txt",
       "controlsSha256": "52370ac98bcc3c85504a882c2db974d3d4874e4c926181680c69d02b25e8aacb",
       "dataBundleUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Crystalis/data.tar.gz",
-      "dataBundleSha256": "f9543a366816b4469b24dcb16fb857c69e5f2ef613e0717f9f0a5e38e8ebc63e",
-      "dataBundleSize": 2331939
+      "dataBundleSha256": "67e67c974590061356e5bf87b1815cb9c2031e8bd84e627bfb0e60119c43141e",
+      "dataBundleSize": 2383869
     },
     {
       "id": "DiscardedV3Remake",
@@ -198,6 +198,30 @@
       "controlsSha256": "1d8830e08bba3c3754e3338b00b3015c0b87ecdbd5b2284bcea7331fdabf51bd"
     },
     {
+      "id": "LexiconGTAV",
+      "primaryTitleId": "CUSA00419",
+      "titleIds": [
+        "CUSA00419",
+        "CUSA00411",
+        "CUSA00880"
+      ],
+      "gameName": "Grand Theft Auto V",
+      "name": "Lexicon GTA V",
+      "version": "",
+      "mode": "both",
+      "desc": "Lexicon GTA V menu. Outfits and vehicles data go to /data/LexiconGTAV.",
+      "open": "Square + D-pad Right",
+      "author": "",
+      "pluginName": "LexiconGTAV.prx",
+      "pluginUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/LexiconGTAV/LexiconGTAV.prx",
+      "pluginSha256": "362826b8ec6fb0f2b0823e240e9f56b0a5c49386d251da7a5f2e456bec0920d0",
+      "pluginSize": 3776512,
+      "metaUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/LexiconGTAV/meta.ini",
+      "metaSha256": "2d6965263bda3f2e97487ab93baa7d229ccb88c6bec34e1a3a3d7ecc83fb8359",
+      "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/LexiconGTAV/controls.txt",
+      "controlsSha256": "e70e1898f42e300ea719dda0c5f1bee907d8b0aa712880f52a730b2eb8e77185"
+    },
+    {
       "id": "LRS",
       "primaryTitleId": "CUSA00419",
       "titleIds": [
@@ -221,32 +245,8 @@
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/LRS/controls.txt",
       "controlsSha256": "b8489e0ae95ca11738711aeba5eed7b27a9d9366a6329b5e9bd0e3eecc5c635d",
       "dataBundleUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/LRS/data.tar.gz",
-      "dataBundleSha256": "bc64dee6af232c4f65541f0d7e2769bb8aaa6f1a757d64ea4af1962b8ba91db3",
-      "dataBundleSize": 3943075
-    },
-    {
-      "id": "LexiconGTAV",
-      "primaryTitleId": "CUSA00419",
-      "titleIds": [
-        "CUSA00419",
-        "CUSA00411",
-        "CUSA00880"
-      ],
-      "gameName": "Grand Theft Auto V",
-      "name": "Lexicon GTA V",
-      "version": "",
-      "mode": "both",
-      "desc": "Lexicon GTA V menu. Outfits and vehicles data go to /data/LexiconGTAV.",
-      "open": "Square + D-pad Right",
-      "author": "",
-      "pluginName": "LexiconGTAV.prx",
-      "pluginUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/LexiconGTAV/LexiconGTAV.prx",
-      "pluginSha256": "362826b8ec6fb0f2b0823e240e9f56b0a5c49386d251da7a5f2e456bec0920d0",
-      "pluginSize": 3776512,
-      "metaUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/LexiconGTAV/meta.ini",
-      "metaSha256": "2d6965263bda3f2e97487ab93baa7d229ccb88c6bec34e1a3a3d7ecc83fb8359",
-      "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/LexiconGTAV/controls.txt",
-      "controlsSha256": "e70e1898f42e300ea719dda0c5f1bee907d8b0aa712880f52a730b2eb8e77185"
+      "dataBundleSha256": "a63c74267f48a62b6ca05395d81241e51f8ea010f0cad3b4b3f09fdaac2de71a",
+      "dataBundleSize": 4302446
     },
     {
       "id": "Nova Protocol",
@@ -272,8 +272,8 @@
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Nova%20Protocol/controls.txt",
       "controlsSha256": "b8489e0ae95ca11738711aeba5eed7b27a9d9366a6329b5e9bd0e3eecc5c635d",
       "dataBundleUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Nova%20Protocol/data.tar.gz",
-      "dataBundleSha256": "efd77478ecba3f9c81d26e29378d8411c882cf8eead848821ab7349d04478418",
-      "dataBundleSize": 1994194
+      "dataBundleSha256": "e8f3d86bbb2f0ac3a5d5c920dc60c333561a1081bdb435c486af6ac1f547cb04",
+      "dataBundleSize": 2309225
     },
     {
       "id": "OptiMenu Classic",
@@ -323,8 +323,8 @@
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Orbitale/controls.txt",
       "controlsSha256": "eee3b1a54b2e9a760623679d46cee623a0ad7cf453ec4819f3917640bfac8b09",
       "dataBundleUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Orbitale/data.tar.gz",
-      "dataBundleSha256": "50a822d2ec2d36ca5584e0bae37b5ac097ceefca0425b349b28967a71cc50d6c",
-      "dataBundleSize": 159846
+      "dataBundleSha256": "cc80bbe0c7610e0bcfb186646189b0d7ae8a2de2b91869e7009ab5ddd1b775d6",
+      "dataBundleSize": 179032
     },
     {
       "id": "Orbitale Coop",
@@ -350,8 +350,8 @@
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Orbitale%20Coop/controls.txt",
       "controlsSha256": "b0f27a42cf3cb96adcb2dbe6ea0a5587e80b33a5c715d36b91065b8c68855618",
       "dataBundleUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Orbitale%20Coop/data.tar.gz",
-      "dataBundleSha256": "50a822d2ec2d36ca5584e0bae37b5ac097ceefca0425b349b28967a71cc50d6c",
-      "dataBundleSize": 159846
+      "dataBundleSha256": "cc80bbe0c7610e0bcfb186646189b0d7ae8a2de2b91869e7009ab5ddd1b775d6",
+      "dataBundleSize": 179032
     },
     {
       "id": "Ozark",
@@ -377,8 +377,8 @@
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Ozark/controls.txt",
       "controlsSha256": "b8489e0ae95ca11738711aeba5eed7b27a9d9366a6329b5e9bd0e3eecc5c635d",
       "dataBundleUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Ozark/data.tar.gz",
-      "dataBundleSha256": "5e18404ceb412d3adb88845c0277ee028b6abd27f97297abc72cc7c263cf679b",
-      "dataBundleSize": 149026
+      "dataBundleSha256": "4f582dec041786b816b8b579d897893e011c3690f63d0ce8d129e847bd36b40e",
+      "dataBundleSize": 167205
     },
     {
       "id": "Se7enSins_Remake",
@@ -500,32 +500,8 @@
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Velora/controls.txt",
       "controlsSha256": "2c9fdd5dc4dba69f315bc9d44dbbe93dad034adf5d5648510fc4ff61343c1419",
       "dataBundleUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/Velora/data.tar.gz",
-      "dataBundleSha256": "4c53636d711420dfb9e544e3302a0f1c5d4b9e560fc4bff79d33ce824c4b7c31",
-      "dataBundleSize": 1766829
-    },
-    {
-      "id": "WZSoftware",
-      "primaryTitleId": "CUSA00419",
-      "titleIds": [
-        "CUSA00419",
-        "CUSA00411",
-        "CUSA00880"
-      ],
-      "gameName": "Grand Theft Auto V",
-      "name": "WZSoftware",
-      "version": "1.57",
-      "mode": "both",
-      "desc": "WZSoftware menu by Azix.cs with Story Mode and Online Mode.",
-      "open": "L1 + Circle",
-      "author": "",
-      "pluginName": "WZSoftware.prx",
-      "pluginUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/WZSoftware/WZSoftware.prx",
-      "pluginSha256": "7c6e6f0ee33a90662258c4b3faed57fae78bcefeba65699c212049f47569f06f",
-      "pluginSize": 1982912,
-      "metaUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/WZSoftware/meta.ini",
-      "metaSha256": "b84781ce33cbadfc5579d905b197d39be79facec84b780a8fd379209380c4f49",
-      "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/WZSoftware/controls.txt",
-      "controlsSha256": "64e4216d814535c4e8c713af849f4cf4366448de4d33a45ab5d42babf02a31b0"
+      "dataBundleSha256": "8ef19d164060ff654fc331d4294dd485994d359746c52ec5bbcbdd54399b37f0",
+      "dataBundleSize": 1842971
     },
     {
       "id": "WhiteWaterV5Remake",
@@ -575,8 +551,32 @@
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/WildeModz/controls.txt",
       "controlsSha256": "992b233f391f773a17b1ca87c647db47c3fee1953cc5fa7bd1b792cfa7cf1742",
       "dataBundleUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/WildeModz/data.tar.gz",
-      "dataBundleSha256": "9791946cf6cc9a63e76334b581f0ff68f05e8341abc4ed11bf232a9b099ebf8e",
-      "dataBundleSize": 250215
+      "dataBundleSha256": "7da6943a164bb79cb4e13bdc13d5f309c42f468fc288e99dcd3e90c100527625",
+      "dataBundleSize": 286977
+    },
+    {
+      "id": "WZSoftware",
+      "primaryTitleId": "CUSA00419",
+      "titleIds": [
+        "CUSA00419",
+        "CUSA00411",
+        "CUSA00880"
+      ],
+      "gameName": "Grand Theft Auto V",
+      "name": "WZSoftware",
+      "version": "1.57",
+      "mode": "both",
+      "desc": "WZSoftware menu by Azix.cs with Story Mode and Online Mode.",
+      "open": "L1 + Circle",
+      "author": "",
+      "pluginName": "WZSoftware.prx",
+      "pluginUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/WZSoftware/WZSoftware.prx",
+      "pluginSha256": "7c6e6f0ee33a90662258c4b3faed57fae78bcefeba65699c212049f47569f06f",
+      "pluginSize": 1982912,
+      "metaUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/WZSoftware/meta.ini",
+      "metaSha256": "b84781ce33cbadfc5579d905b197d39be79facec84b780a8fd379209380c4f49",
+      "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/WZSoftware/controls.txt",
+      "controlsSha256": "64e4216d814535c4e8c713af849f4cf4366448de4d33a45ab5d42babf02a31b0"
     },
     {
       "id": "XlesterX",
@@ -602,8 +602,8 @@
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/XlesterX/controls.txt",
       "controlsSha256": "74e6ec4098343c126ba98833a6750adf865996842c072062d2829b95548cdf13",
       "dataBundleUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA00419/XlesterX/data.tar.gz",
-      "dataBundleSha256": "7967b834f549cc5bd3c48556459d7c833d9f40f5a3a21b4433bd8684ef1db915",
-      "dataBundleSize": 162615
+      "dataBundleSha256": "71c9c08a7170d827742236d7af59ba9ae80b3dcc9a0ffe60ebac85958dc60ca3",
+      "dataBundleSize": 170053
     },
     {
       "id": "GetSmackd_FN",
@@ -614,17 +614,17 @@
       ],
       "gameName": "Fortnite",
       "name": "#Get Smackd FN (v05.31)",
-      "version": "v144",
+      "version": "v145",
       "mode": "both",
-      "desc": "Fortnite CUSA07022 / CUSA07669 v05.31 modern 9-tab PC-style UI (movable Menu, Watermark + live FPS, Feature List, Enemy Counter), fixed ESP projection Roll & Sprint/Camera FOV lock, PS4 safe FPS Boost, Live Match Skin Changer, Silent Aim + LWProjectile, Aimbot, Triggerbot & Config.",
+      "desc": "Fortnite CUSA07022 / CUSA07669 v05.31 modern 9-tab PC-style UI (movable Menu, Watermark + live FPS, Feature List, Enemy Counter), Unlock FPS (120 / Unlimited + VSync off), fixed ESP projection Roll & Sprint/Camera FOV lock, PS4 safe FPS Boost, Live Match Skin Changer, Silent Aim + LWProjectile, Aimbot, Triggerbot & Config.",
       "open": "R1 + Square",
       "author": "#Get Smackd",
       "pluginName": "fn_chests.sprx",
       "pluginUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA07022/GetSmackd_FN/fn_chests.sprx",
-      "pluginSha256": "5827533bab805e1f4f5a20db3c8cdba1e2a95b5bf4022a569db497b0aab4b148",
-      "pluginSize": 346864,
+      "pluginSha256": "3ebd8a7b6a080229396081a3942a02a27976b4bdbf3e61fe9c4806a194d7c787",
+      "pluginSize": 363472,
       "metaUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA07022/GetSmackd_FN/meta.ini",
-      "metaSha256": "4e3a99ef5dd24e1b52830f36a57a4d291ea69e11c076b8dd9f42da62ec2996d5",
+      "metaSha256": "0da7645ee505bafac4543cfbe6676e4e52af36809119db14667fce24e8dc143e",
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA07022/GetSmackd_FN/controls.txt",
       "controlsSha256": "170122c52b12b7479a12eadbaa5618a89669bd242d480d59cab55b4fc5cbc721"
     }
