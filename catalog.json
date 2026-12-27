@@ -658,17 +658,17 @@
       "name": "GetSmackd",
       "version": "v2.9",
       "mode": "both",
-      "desc": "GetSmackd Fortnite PS4 Menu v2.9: Player-only Spinbot + Spin Speed, Triggerbot + Delay, Target Lock Box, 2D Player Radar, Health & Shield ESP, Player Chams (Solid Fill / Glow Outline / X-Ray Wire), Crosshair styles, 6-tab layout incl. FPS Boost tab (Mobile Potato preset + CVar engine), 2-button Menu Open Bind (D-Pad Right + R3 default), 3-stage boot notifications, 3 profile configs.",
+      "desc": "GetSmackd Fortnite PS4 Menu v2.9: Player-only Spinbot + Spin Speed, Triggerbot + Delay, Target Lock Box, 2D Player Radar, Health & Shield ESP, Player Chams (Solid Fill / Glow Outline / X-Ray Wire), Persistent Skin Changer (Lobby Mannequins + In-Game auto-save/apply via skins.bin), Crosshair styles, 6-tab layout incl. FPS Boost tab (Mobile Potato preset + CVar engine), 2-button Menu Open Bind (D-Pad Right + R3 default), 3-stage boot notifications, 3 profile configs.",
       "open": "D-Pad Right + R3",
       "author": "GetSmackd",
       "pluginName": "getsmackd_fn.prx",
       "pluginUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA07022/GetSmackdFN/getsmackd_fn.prx",
-      "pluginSha256": "f7f24ac80ff1448852e1e4808a6c55c0f03255d487a5058a726e61e0e7cab74e",
+      "pluginSha256": "1e16d7e264edb2cd461fbfb4178c76cda64db6900416df5553cf360cb1fc2013",
       "pluginSize": 5308320,
       "metaUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA07022/GetSmackdFN/meta.ini",
-      "metaSha256": "987639326360e6517d26ad21aefca41d1f795e58337d213d1060f1c93656e3ba",
+      "metaSha256": "2ad860c8362740bb907bcb90ee68e8bb7f719f24aa370b777f8ab32f1683e168",
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA07022/GetSmackdFN/controls.txt",
-      "controlsSha256": "0cbe59d2a59c8159e13ec13915a794385353c8f42033fd6b373944f48e3db248"
+      "controlsSha256": "dc8efd6fbd27f89319cf2467f556c1f8b3c9d50aacf676b422216740cbdb9dd4"
     },
     {
       "id": "Infinity_FN",
