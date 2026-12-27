@@ -1,4 +1,4 @@
-﻿Open / Close Menu: Touchpad
+﻿Open / Close Menu: D-Pad Right + R3 (customizable 2-button combo in Settings)
 Navigate: D-Pad Up / Down
 Switch Tabs: L1 / R1 (Combat, Visuals, Players, World, FPS, Settings)
 Toggle / Activate / Open Picker: Cross (X) or Square
