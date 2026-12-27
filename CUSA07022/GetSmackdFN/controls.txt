@@ -4,4 +4,4 @@ Switch Tabs: L1 / R1 (Combat, Visuals, Players, World, FPS, Settings)
 Toggle / Activate / Open Picker: Cross (X) or Square
 Adjust Sliders / Config Profile: D-Pad Left / Right
 Color Picker (when open): D-Pad Up/Down = R/G/B, Left/Right = +/-5, L1/R1 = +/-25, X/Square/Circle = Close
-Config & Map Files: /data/GoldHEN/GetSmackdFN/profile_1..3.bin, fn_globals.bin & chestmap.bin
+Config, Skin & Map Files: /data/GoldHEN/GetSmackdFN/profile_1..3.bin, skins.bin, fn_globals.bin & chestmap.bin
