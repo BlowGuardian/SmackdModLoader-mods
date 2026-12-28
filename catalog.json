@@ -666,9 +666,9 @@
       "pluginSha256": "fa6b7edc93f48fb4066675ece4def2d5a9464600a838e4c5fc7f3b3135c17ddf",
       "pluginSize": 5308320,
       "metaUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA07022/GetSmackdFN/meta.ini",
-      "metaSha256": "a2916a7a59cce6f1e5c39a4f4d1767b462ddda350a6accc51d92fe3f354a6180",
+      "metaSha256": "61e53989a7e44d1fd472fec846c4d7b7bbaf48b388a550644f5be68d1a718a99",
       "controlsUrl": "https://raw.githubusercontent.com/BlowGuardian/SmackdModLoader-mods/main/CUSA07022/GetSmackdFN/controls.txt",
-      "controlsSha256": "4936cb079c5586b65bb5e7e1d0b819069e48a236d69a661176f803451a2a0d48"
+      "controlsSha256": "dc8efd6fbd27f89319cf2467f556c1f8b3c9d50aacf676b422216740cbdb9dd4"
     },
     {
       "id": "Infinity_FN",
