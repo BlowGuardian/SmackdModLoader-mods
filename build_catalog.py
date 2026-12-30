@@ -31,6 +31,7 @@ TITLE_NAMES = {
     "CUSA00880": "Grand Theft Auto V",
     "CUSA07022": "Fortnite",
     "CUSA07669": "Fortnite",
+    "CUSA59864": "ONE MAP",
 }
 
 

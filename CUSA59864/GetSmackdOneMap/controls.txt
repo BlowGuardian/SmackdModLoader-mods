@@ -1,0 +1,7 @@
+Open / Close Menu: D-Pad Right + R3 (customizable 2-button combo in Settings)
+Navigate: D-Pad Up / Down (within column), Left / Right (switch columns)
+Switch Tabs: L1 / R1 (Combat, Visuals, Player, Settings)
+Toggle / Edit Mode / Click: Cross (X) or Left Stick Cursor + X/R2
+Drag Menu / Watermark / Sliders: Left Stick Cursor + Hold Cross (X) or R2
+Quick Adjust / Color Picker: L2 / R2, Circle = Back / Close
+Config Files: /data/GoldHEN/OneMap/profile_1..3.bin & ui_globals.bin
